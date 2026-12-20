@@ -1,0 +1,14 @@
+{
+  "name": "sharni-healthcare-limited",
+  "version": "1.0.0",
+  "description": "Sharni Healthcare Limited - Quality healthcare products and reliable supplies",
+  "scripts": {
+    "test": "echo \"No tests specified\""
+  },
+  "keywords": ["healthcare", "medical", "supplies"],
+  "author": "Sharni Healthcare Limited",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
